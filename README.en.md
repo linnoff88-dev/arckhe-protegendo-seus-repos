@@ -1,6 +1,6 @@
 # 🛡️ Protecting your repos
 
-[![Protecting your repos](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![Protecting your repos](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-protegendo-seus-repos/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ This is a guide for anyone who keeps code on GitHub (or a similar service) and w
 
 ## 📖 User guide
 
-Complete guide (landing page + step-by-step): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Complete guide (landing page + step-by-step): **https://linnoff88-dev.github.io/arckhe-protegendo-seus-repos/guia/en/**
 
 The full overview, in continuous prose: [docs/VISAO.md](docs/VISAO.md) (in Portuguese).
 
