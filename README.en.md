@@ -40,4 +40,4 @@ The full overview, in continuous prose: [docs/VISAO.md](docs/VISAO.md) (in Portu
 
 ## License
 
-Text licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Made by [ARCKHÉ AI](https://ARCKHÉ AI) — open and free content.
+Text licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Made by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) — open and free content.
