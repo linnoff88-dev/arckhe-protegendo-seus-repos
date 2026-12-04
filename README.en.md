@@ -1,6 +1,6 @@
 # 🛡️ Protecting your repos
 
-[![Protecting your repos](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-protegendo-seus-repos/guia/en/)
+[![Protecting your repos](https://linnoff88-dev.github.io/arckhe-protegendo-seus-repos/guia/)](https://linnoff88-dev.github.io/arckhe-protegendo-seus-repos/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
