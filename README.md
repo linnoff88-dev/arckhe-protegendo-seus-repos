@@ -40,4 +40,4 @@ A visão inteira, em texto corrido: [docs/VISAO.md](docs/VISAO.md).
 
 ## Licença
 
-Texto sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-protegendo-seus-repos) — conteúdo aberto e gratuito.
+Texto sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-protegendo-seus-repos/) — conteúdo aberto e gratuito.
